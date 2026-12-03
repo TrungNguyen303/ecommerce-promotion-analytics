@@ -1,0 +1,18 @@
+# Environments and secrets
+.venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+
+# Large / regenerable data (raw files are downloaded from Kaggle, see README)
+data/raw/*
+!data/raw/.gitkeep
+data/rejected/*
+!data/rejected/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Power BI local artefacts
+*.pbix.bak
+.pytest_cache/
