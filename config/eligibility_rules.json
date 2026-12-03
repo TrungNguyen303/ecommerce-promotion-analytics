@@ -1,0 +1,304 @@
+{
+  "programme": {
+    "programme_id": "PRG-5FOR5-001",
+    "programme_name": "Buy 5 Save 5%",
+    "description": "Fictional quantity-based programme: 5% off when buying five qualifying items."
+  },
+  "analysis": {
+    "analysis_date": "2024-01-17",
+    "sales_window_days": 30,
+    "valid_sale_statuses": [
+      "Complete",
+      "Shipped",
+      "Processing"
+    ]
+  },
+  "rules": [
+    {
+      "category": "Accessories",
+      "category_enabled": true,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Active",
+      "category_enabled": true,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Blazers & Jackets",
+      "category_enabled": false,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Clothing Sets",
+      "category_enabled": false,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Dresses",
+      "category_enabled": false,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Fashion Hoodies & Sweatshirts",
+      "category_enabled": false,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Intimates",
+      "category_enabled": true,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Jeans",
+      "category_enabled": false,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Jumpsuits & Rompers",
+      "category_enabled": true,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Leggings",
+      "category_enabled": true,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Maternity",
+      "category_enabled": true,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Outerwear & Coats",
+      "category_enabled": false,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Pants",
+      "category_enabled": false,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Pants & Capris",
+      "category_enabled": false,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Plus",
+      "category_enabled": true,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Shorts",
+      "category_enabled": true,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Skirts",
+      "category_enabled": true,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Sleep & Lounge",
+      "category_enabled": true,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Socks",
+      "category_enabled": true,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Socks & Hosiery",
+      "category_enabled": true,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Suits",
+      "category_enabled": false,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Suits & Sport Coats",
+      "category_enabled": false,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Sweaters",
+      "category_enabled": false,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Swim",
+      "category_enabled": false,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Tops & Tees",
+      "category_enabled": true,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    },
+    {
+      "category": "Underwear",
+      "category_enabled": true,
+      "minimum_asp": 5.0,
+      "maximum_asp": 50.0,
+      "minimum_gross_margin": 0.4,
+      "minimum_available_inventory": 5,
+      "minimum_units_sold_30d": 1,
+      "minimum_post_discount_margin": 0.35,
+      "discount_percentage": 0.05
+    }
+  ]
+}
