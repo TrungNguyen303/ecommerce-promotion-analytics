@@ -1,0 +1,128 @@
+{
+  "name": "Promotional Assortment - Commercial Analytics",
+  "dataColors": [
+    "#2F5FA3",
+    "#4F92D6",
+    "#4CA35A",
+    "#B3261E",
+    "#B4BAC2",
+    "#E8A200",
+    "#1F5FA8",
+    "#7A4EA3"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1B2A41",
+  "tableAccent": "#2F5FA3",
+  "good": "#4CA35A",
+  "neutral": "#E8A200",
+  "bad": "#B3261E",
+  "maximum": "#2F5FA3",
+  "center": "#C9D9EE",
+  "minimum": "#F4F7FB",
+  "textClasses": {
+    "callout": { "fontSize": 24, "fontFace": "Segoe UI Semibold", "color": "#1B2A41" },
+    "title": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1B2A41" },
+    "header": { "fontSize": 11, "fontFace": "Segoe UI Semibold", "color": "#1B2A41" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#52514E" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E1E5EA" } }, "radius": 6 }],
+        "dropShadow": [{ "show": false }],
+        "title": [{
+          "show": true,
+          "fontColor": { "solid": { "color": "#1B2A41" } },
+          "fontSize": 12,
+          "fontFamily": "Segoe UI Semibold",
+          "alignment": "left"
+        }],
+        "padding": [{ "top": 8, "bottom": 8, "left": 12, "right": 12 }],
+        "valueAxis": [{
+          "gridlineShow": true,
+          "gridlineColor": { "solid": { "color": "#ECEFF3" } },
+          "gridlineThickness": 1,
+          "labelColor": { "solid": { "color": "#52514E" } },
+          "fontSize": 9
+        }],
+        "categoryAxis": [{
+          "gridlineShow": false,
+          "labelColor": { "solid": { "color": "#52514E" } },
+          "fontSize": 9
+        }],
+        "legend": [{
+          "show": true,
+          "position": "Top",
+          "labelColor": { "solid": { "color": "#52514E" } },
+          "fontSize": 9
+        }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F4F6F8" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#F4F6F8" } }, "transparency": 0 }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#1B2A41" } }, "fontSize": 24, "fontFamily": "Segoe UI Semibold" }],
+        "categoryLabels": [{ "show": true, "color": { "solid": { "color": "#52514E" } }, "fontSize": 10 }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{ "show": true, "fontColor": { "solid": { "color": "#52514E" } }, "textSize": 9 }],
+        "items": [{ "fontColor": { "solid": { "color": "#1B2A41" } }, "textSize": 10 }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [{
+          "gridVertical": false,
+          "gridHorizontal": true,
+          "gridHorizontalColor": { "solid": { "color": "#ECEFF3" } },
+          "rowPadding": 4,
+          "textSize": 9
+        }],
+        "columnHeaders": [{
+          "fontColor": { "solid": { "color": "#1B2A41" } },
+          "backColor": { "solid": { "color": "#F4F6F8" } },
+          "fontFamily": "Segoe UI Semibold",
+          "wordWrap": true
+        }],
+        "values": [{
+          "fontColorPrimary": { "solid": { "color": "#1B2A41" } },
+          "backColorPrimary": { "solid": { "color": "#FFFFFF" } },
+          "fontColorSecondary": { "solid": { "color": "#1B2A41" } },
+          "backColorSecondary": { "solid": { "color": "#FFFFFF" } }
+        }],
+        "total": [{ "fontFamily": "Segoe UI Semibold", "backColor": { "solid": { "color": "#F4F6F8" } } }]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "columnHeaders": [{ "fontColor": { "solid": { "color": "#1B2A41" } }, "backColor": { "solid": { "color": "#F4F6F8" } } }],
+        "rowHeaders": [{ "fontColor": { "solid": { "color": "#1B2A41" } } }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "lineStyles": [{ "strokeWidth": 2, "showMarker": false }]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    },
+    "actionButton": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    }
+  }
+}
